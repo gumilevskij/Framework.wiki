@@ -5,5 +5,4 @@ Economists use the *DYNARE* and *IRIS* toolkits for macroeconomic modeling. In t
 *Python*, on the other hand, has a rapidly growing user base. It is a high-level, versatile programming language known for its readability and simplicity, and it is free to use. The solutions for these  models require specialized techniques that are not readily available in the extensive array of Python’s  scientific modeling packages. To fill this gap, we developed the `Snowdrop` package, which provides researchers with the tools they need to address the fundamental challenges of these models, including estimation, modeling, and forecasting.
 
 For a quick introduction to `Snowdrop` module, please see
-[Computing GE Models.pdf](https://github.com/user-attachments/files/21560001/Computing.GE.Models.pdf)
-
+[Computing GE Models.pdf](https://github.com/user-attachments/files/21563558/Computing.GE.Models.pdf)
